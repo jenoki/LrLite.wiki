@@ -10,6 +10,7 @@ LrLite has 12 buttons and 1 rotator dial, once LrLite connects to PC/Mac, then p
 At This moment, Keyboard definitions are in program source code. 
 In future releases, definitions are set by PC/Mac.
 
+
 ## how to build?
 LrLite has made from 2 elements.
 ### 1. Print Circuit Board(PCB)
@@ -22,3 +23,5 @@ Firmware works on microcontroller, Watching whether buttons are pushed , Sending
 
 ## What Equipments is needed?
 ### 1. ST micro 'ST-Link/V2' programmer debugger.
+Used for programming STM32 chip.
+It's enough with chap ST-V2 clone.
