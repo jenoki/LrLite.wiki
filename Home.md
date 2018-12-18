@@ -14,4 +14,5 @@ In future releases, definitions are set by PC/Mac.
 LrLite has made from 2 elements.
 1. Print Circuit Board(PCB)
 LrLite is embedded hardware project, that needs embedded micro controller on board.
-Repository contains PCB board gerber file, You can order PCB on manufacturing service such as elecrow/seeed fusion etc.
+Repository contains PCB board gerber file, 
+You can order PCB on manufacturing service such as elecrow/seeed fusion etc. using this gerber file.
