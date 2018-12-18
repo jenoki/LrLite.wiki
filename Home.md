@@ -7,7 +7,7 @@ LrLite is Programmable USB Keyboard development project.
 LrLite has 12 buttons and 1 rotator dial, once LrLite connects to PC/Mac, then push button / rotate dial, LrLite predefined code to PC/Mac, that act as keyboard strokes.
 
 ## how to define keys?
-Now keyboard definitions are in program source code. 
+At This moment, Keyboard definitions are in program source code. 
 In future releases, definitions are set by PC/Mac.
 
 ## how to build?
@@ -18,5 +18,7 @@ Repository contains PCB board gerber files,
 You can order PCB on manufacturing service(such as elecrow/seeed fusion etc.), using this gerber files.
 And solder other electric components.
 ### 2. Microcontroller firmware.
-Firmware works on microcontroller, watching whether buttons are pushed , sending keycords to PC/Mac via USB...blah,blah,blah.
+Firmware works on microcontroller, Watching whether buttons are pushed , Sending keycords to PC/Mac via USB...blah,blah,blah.
 
+## What Equipments is needed?
+### 1. ST micro 'ST-Link/V2' programmer debugger.
