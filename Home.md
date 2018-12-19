@@ -2,7 +2,7 @@
 
 ## what’s this?
 LrLite is Programmable USB Keyboard development project.
-![LrLite example](http://github.com/jenoki/LrLite/LrLite.png)
+![LrLite example](http://github.com/jenoki/LrLite/blob/master/LrLite.png)
 ## how this work?
 LrLite has 12 buttons and 1 rotator dial, once LrLite connects to PC/Mac, then push button / rotate dial, LrLite predefined code to PC/Mac, that act as keyboard strokes.
 
