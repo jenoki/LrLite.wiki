@@ -3,13 +3,13 @@
 ## What’s this?
 LrLite is Programmable USB Keyboard development project.
 ![LrLite example](https://github.com/jenoki/LrLite/blob/master/LrLite.png)
-## how this work?
+## How this work?
 LrLite has 12 buttons and 1 rotator dial, once LrLite connects to PC/Mac, then push button / rotate dial, LrLite predefined code to PC/Mac, that act as PC/Mac keyboard strokes.
 
 ## How to define keys?
 At This moment, Keyboard definitions are in program source code. 
 In future releases, definitions are set by PC/Mac.
-Key define can set with Shift/Ctrl/Alt/(Win/Apple) key combinations ,useful for key combination.
+Key define can set with Shift/Ctrl/Alt/(Windows/Apple) key combinations ,useful for key combination.
 
 ## How to build?
 LrLite has made from 2 elements.
@@ -29,3 +29,5 @@ It's enough with chap ST-V2 clone.
 ### 2. PC/Mac (development platform)
 LrLite uses Ac6 [System Workbench for STM32](http://www.openstm32.org/)
 Download and install.
+### 3. Micro-B USB cable
+USB type A/C - Micro B cable
